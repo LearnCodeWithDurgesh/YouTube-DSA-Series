@@ -4,31 +4,28 @@ import stack.Stack;
 
 public class ReverseString {
 
-    //reverse the string and return it
+    // reverse the string and return it
     public static String reverseString(String str) {
 
         Stack stack = new Stack(str.length());
 
-        //loop: to fetch characters one by one
+        // loop: to fetch characters one by one
         for (int i = 0; i < str.length(); i++)
-            //important thing:
+            // important thing:
             stack.push(str.charAt(i));
-
 
         //
         // stack.displayElements();
-//        StringBuilder builder = new StringBuilder();
+        // StringBuilder builder = new StringBuilder();
         StringBuilder result = new StringBuilder();
         while (!stack.isEmpty()) {
             int pop = stack.pop();
             result.append((char) pop);
         }
 
-        //System.out.println(result);
-
+        // System.out.println(result);
 
         return result.toString();
-
 
     }
 
